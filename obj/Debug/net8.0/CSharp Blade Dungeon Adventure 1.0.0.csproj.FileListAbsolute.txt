@@ -1,0 +1,14 @@
+/Users/fabioperettiguimaraes/Documents/_CODING/CSharp/CSharp Blade Dungeon Adventure 1.0.0/bin/Debug/net8.0/CSharp Blade Dungeon Adventure 1.0.0
+/Users/fabioperettiguimaraes/Documents/_CODING/CSharp/CSharp Blade Dungeon Adventure 1.0.0/bin/Debug/net8.0/CSharp Blade Dungeon Adventure 1.0.0.deps.json
+/Users/fabioperettiguimaraes/Documents/_CODING/CSharp/CSharp Blade Dungeon Adventure 1.0.0/bin/Debug/net8.0/CSharp Blade Dungeon Adventure 1.0.0.runtimeconfig.json
+/Users/fabioperettiguimaraes/Documents/_CODING/CSharp/CSharp Blade Dungeon Adventure 1.0.0/bin/Debug/net8.0/CSharp Blade Dungeon Adventure 1.0.0.dll
+/Users/fabioperettiguimaraes/Documents/_CODING/CSharp/CSharp Blade Dungeon Adventure 1.0.0/bin/Debug/net8.0/CSharp Blade Dungeon Adventure 1.0.0.pdb
+/Users/fabioperettiguimaraes/Documents/_CODING/CSharp/CSharp Blade Dungeon Adventure 1.0.0/obj/Debug/net8.0/CSharp Blade Dungeon Adventure 1.0.0.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fabioperettiguimaraes/Documents/_CODING/CSharp/CSharp Blade Dungeon Adventure 1.0.0/obj/Debug/net8.0/CSharp Blade Dungeon Adventure 1.0.0.AssemblyInfoInputs.cache
+/Users/fabioperettiguimaraes/Documents/_CODING/CSharp/CSharp Blade Dungeon Adventure 1.0.0/obj/Debug/net8.0/CSharp Blade Dungeon Adventure 1.0.0.AssemblyInfo.cs
+/Users/fabioperettiguimaraes/Documents/_CODING/CSharp/CSharp Blade Dungeon Adventure 1.0.0/obj/Debug/net8.0/CSharp Blade Dungeon Adventure 1.0.0.csproj.CoreCompileInputs.cache
+/Users/fabioperettiguimaraes/Documents/_CODING/CSharp/CSharp Blade Dungeon Adventure 1.0.0/obj/Debug/net8.0/CSharp Blade Dungeon Adventure 1.0.0.dll
+/Users/fabioperettiguimaraes/Documents/_CODING/CSharp/CSharp Blade Dungeon Adventure 1.0.0/obj/Debug/net8.0/refint/CSharp Blade Dungeon Adventure 1.0.0.dll
+/Users/fabioperettiguimaraes/Documents/_CODING/CSharp/CSharp Blade Dungeon Adventure 1.0.0/obj/Debug/net8.0/CSharp Blade Dungeon Adventure 1.0.0.pdb
+/Users/fabioperettiguimaraes/Documents/_CODING/CSharp/CSharp Blade Dungeon Adventure 1.0.0/obj/Debug/net8.0/CSharp Blade Dungeon Adventure 1.0.0.genruntimeconfig.cache
+/Users/fabioperettiguimaraes/Documents/_CODING/CSharp/CSharp Blade Dungeon Adventure 1.0.0/obj/Debug/net8.0/ref/CSharp Blade Dungeon Adventure 1.0.0.dll
